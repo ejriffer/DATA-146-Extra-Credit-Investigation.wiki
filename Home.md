@@ -8,4 +8,7 @@ The data that was explored in this report was a household survey from the West A
 
 ![Location Histogram](https://github.com/ejriffer/DATA-146-Extra-Credit-Investigation/issues/1#issue-741061576)
 
+![Size Histogram](https://github.com/ejriffer/DATA-146-Extra-Credit-Investigation/issues/2#issue-741106944)
+
+
 
