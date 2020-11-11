@@ -12,5 +12,10 @@ The data that was explored in this report was a household survey from the West A
 
 !(https://github.com/ejriffer/DATA-146-Extra-Credit-Investigation/issues/4#issue-741109446)
 
+!(https://github.com/ejriffer/DATA-146-Extra-Credit-Investigation/issues/5#issue-741109792)
+
+!(https://github.com/ejriffer/DATA-146-Extra-Credit-Investigation/issues/6#issue-741110116)
+
+!(https://github.com/ejriffer/DATA-146-Extra-Credit-Investigation/issues/3#issue-741109148)
 
 
