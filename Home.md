@@ -32,6 +32,8 @@ The next classification model run on the data was a kNN model. A range of values
 
 So, the best kNN model was with no scaler, at 68.5%, which outperforms the best Logistic Regression model by almost 4%. 
 
+kNN Graph: !(https://github.com/ejriffer/DATA-146-Extra-Credit-Investigation/issues/7#issue-741755847)
+
 ## Decision Tree Classifier
 
 The next classification model run on the data was a Decision Tree Classifier model. A range of values for max depth and min sample split were tested, and the values of max depth = 7 and min sample split = 4 had the highest test accuracy at 71.8% and a mse of 0.63 After finding these optimal values the data was then standardized using the 4 standardization techniques used for Logistic Regression and kNN. MinMaxScaler, RobustScaler, and StandardScaler all performed just under the Decision Tree with no standardization, all coming in with accuracies of 71.1% and mses of 0.64. The Normalizer performed the worst, with an accuracy of 67.3% and a mse of 0.70. 
@@ -47,5 +49,7 @@ So the best Random Forest Classifier, rounding out to 2 decimal points was the R
 ## Conclusion
 
 Comparing all of the classification models run on this data the most accurate was the Random Forest Classifier at 72.47%. So, based on the location, wealth, gender, age, and size of the individual this model will accurately predict their education level 72.47% of the time. 
+
+
 
 
