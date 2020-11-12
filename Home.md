@@ -40,6 +40,12 @@ So the best Decision Tree model was with no scaler at 71.8%, which outperforms t
 
 ## Random Forest Classifier
 
-The last classifier model run on the data was a Random Forest Classifier model. A range of values for max depth, min sample split, and the number of trees were tested, and the values of number of trees = 50, max depth = 9, and min sample split = 4 had the highest test accuracy at 72.5% and a mse of 0.61. After finding these optimal values the data was then standardized using the 4 standardization techniques used for Logistic Regression, kNN, and Decision Tree Classifier. MinMaxScaler, RobustScaler, and StandardScaler all performed as well as the Random Forest Classifier with no standardization at 72.5%, with a mse of 0.61 as well. 
+The last classifier model run on the data was a Random Forest Classifier model. A range of values for max depth, min sample split, and the number of trees were tested, and the values of number of trees = 50, max depth = 9, and min sample split = 4 had the highest test accuracy at 72.5% and a mse of 0.61. After finding these optimal values the data was then standardized using the 4 standardization techniques used for Logistic Regression, kNN, and Decision Tree Classifier. MinMaxScaler, RobustScaler, and StandardScaler all performed as well as the Random Forest Classifier with no standardization at 72.5%, with a mse of 0.61 as well. The Normalizer performed the worst at 69.1% accuracy with a mse of 0.67. 
+
+So the best Random Forest Classifier, rounding out to 2 decimal points was the RoubustScaler at 72.47%, which outperforms the best Decision Tree, kNN, and Logistic Regression models. 
+
+## Conclusion
+
+Comparing all of the classification models run on this data the most accurate was the Random Forest Classifier at 72.47%. So, based on the location, wealth, gender, age, and size of the individual this model will accurately predict their education level 72.47% of the time. 
 
 
