@@ -48,4 +48,6 @@ So the best Random Forest Classifier, rounding out to 2 decimal points was the R
 
 ## Conclusion
 
-Comparing all of the classification models run on this data the most accurate was the Random Forest Classifier at 72.47%. So, based on the location, wealth, gender, age, and size of the individual this model will accurately predict their education level 72.47% of the time. 
+Comparing all of the classification models run on this data the most accurate was the Random Forest Classifier at 72.47%. So, based on the location, wealth, gender, age, and size of the individual this model will accurately predict their education level 72.47% of the time. Throughout this report the accuracy improved, but there are most likely different models, or models with different parameters that can improve upon the best accuracy found here.
+
+Final Comparison: !(https://github.com/ejriffer/DATA-146-Extra-Credit-Investigation/issues/8#issue-741765851)
